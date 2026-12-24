@@ -1,0 +1,6 @@
+department,agents,monthly_plan,prior_6m_tickets,last_6m_tickets,volume_change_pct,prior_utilisation_pct,last_utilisation_pct,prior_sla_pct,last_sla_pct,sla_change_pts
+CRM & Integrations,6,96,459,779,69.7,79.7,135.2,76.5,50.0,-26.5
+Security & Compliance,4,47,195,206,5.6,69.1,73.0,82.1,77.2,-4.9
+Application Support,9,144,654,698,6.7,75.7,80.8,85.5,84.1,-1.4
+Training & LMS,5,86,313,338,8.0,60.7,65.5,86.3,86.1,-0.2
+Cloud & Infrastructure,6,84,401,381,-5.0,79.6,75.6,73.8,78.2,4.4

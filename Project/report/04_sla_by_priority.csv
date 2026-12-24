@@ -1,0 +1,5 @@
+priority,target_resolution_hours,tickets,breached,sla_pct,goal_pct,gap_pts,mean_hours,median_hours
+Critical,4.0,528,148,72.0,95.0,-23.0,41.2,2.8
+High,8.0,1569,442,71.8,90.0,-18.2,46.3,5.3
+Medium,24.0,2702,598,77.9,90.0,-12.1,71.0,13.8
+Low,72.0,1499,203,86.4,85.0,1.4,90.2,31.9

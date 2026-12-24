@@ -1,0 +1,16 @@
+customer_id,industry,customer_tier,tickets,breached,breach_pct,avg_csat,open_tickets,risk_rank
+C0163,Healthcare,Small Business,15,9,60.0,3.2,1,1
+C0051,Healthcare,Small Business,11,6,54.5,2.75,0,2
+C0197,Healthcare,Enterprise,12,6,50.0,3.6,0,3
+C0049,Insurance,Mid-Market,10,5,50.0,3.67,1,3
+C0118,Healthcare,Mid-Market,10,5,50.0,4.25,0,3
+C0097,Real Estate,Enterprise,13,6,46.2,4.14,0,4
+C0156,Healthcare,Enterprise,11,5,45.5,3.5,0,5
+C0192,Education,Enterprise,11,5,45.5,4.0,0,5
+C0017,Financial Services,Mid-Market,18,8,44.4,3.86,0,6
+C0238,Education,Enterprise,19,8,42.1,4.0,0,7
+C0157,Insurance,Mid-Market,24,10,41.7,4.0,1,8
+C0181,Agriculture,Mid-Market,15,6,40.0,3.4,0,9
+C0067,Insurance,Enterprise,10,4,40.0,3.67,0,9
+C0082,Insurance,Mid-Market,10,4,40.0,4.0,1,9
+C0099,Healthcare,Small Business,10,4,40.0,3.8,0,9

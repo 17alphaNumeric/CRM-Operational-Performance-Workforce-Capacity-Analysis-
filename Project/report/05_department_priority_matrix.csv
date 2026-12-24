@@ -1,0 +1,21 @@
+department,priority,tickets,breached,sla_pct
+Application Support,Critical,34,10,70.6
+Application Support,High,151,26,82.8
+Application Support,Medium,330,58,82.3
+Application Support,Low,183,17,90.7
+CRM & Integrations,Critical,67,40,40.3
+CRM & Integrations,High,216,127,41.2
+CRM & Integrations,Medium,337,163,51.6
+CRM & Integrations,Low,159,59,62.7
+Cloud & Infrastructure,Critical,47,11,76.6
+Cloud & Infrastructure,High,130,37,71.5
+Cloud & Infrastructure,Medium,138,28,79.7
+Cloud & Infrastructure,Low,66,7,89.4
+Security & Compliance,Critical,28,7,75.0
+Security & Compliance,High,55,22,60.0
+Security & Compliance,Medium,85,13,84.7
+Security & Compliance,Low,38,5,86.8
+Training & LMS,Critical,7,1,85.7
+Training & LMS,High,43,9,79.1
+Training & LMS,Medium,150,22,85.3
+Training & LMS,Low,138,15,89.1

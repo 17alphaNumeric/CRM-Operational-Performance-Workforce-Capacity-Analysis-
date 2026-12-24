@@ -1,0 +1,31 @@
+agent_id,agent_name,department,seniority,monthly_plan,avg_monthly_tickets,utilisation_pct,sla_pct,load_rank_in_dept
+A012,Liam Doyle,CRM & Integrations,Associate,15,24.3,162.2,27.8,1
+A015,Omar Bauer,CRM & Integrations,Associate,15,23.7,157.8,52.1,2
+A011,Keiko Ito,CRM & Integrations,Senior,18,27.0,150.0,44.4,3
+A005,Elena Moreau,Application Support,Associate,15,16.7,111.1,76.0,1
+A010,Jonas Weber,CRM & Integrations,Senior,18,20.0,111.1,78.3,4
+A013,Maya Rahman,CRM & Integrations,Associate,15,16.3,108.9,55.1,5
+A014,Nadia Costa,CRM & Integrations,Associate,15,16.0,106.7,70.8,6
+A021,Umar Aziz,Cloud & Infrastructure,Associate,13,12.3,94.9,56.8,1
+A007,Grace Novak,Application Support,Associate,15,14.0,93.3,82.9,2
+A002,Ben Reyes,Application Support,Senior,18,16.7,92.6,90.0,3
+A004,Diego Patel,Application Support,Associate,15,12.3,82.2,86.5,4
+A025,Yusuf Demir,Training & LMS,Associate,16,12.3,77.1,83.8,1
+A019,Sami Nasser,Cloud & Infrastructure,Associate,13,10.0,76.9,76.7,2
+A023,Will Lane,Training & LMS,Senior,19,14.3,75.4,83.7,2
+A016,Priya Singh,Cloud & Infrastructure,Senior,16,12.0,75.0,94.4,3
+A006,Farid Haddad,Application Support,Associate,15,11.0,73.3,87.9,5
+A008,Hugo Kim,Application Support,Associate,15,11.0,73.3,71.9,5
+A026,Zoe Quist,Training & LMS,Associate,16,11.7,72.9,91.4,3
+A009,Imani Santos,Application Support,Associate,15,10.7,71.1,93.8,7
+A027,Aiden Boyd,Security & Compliance,Senior,14,9.7,69.0,89.7,1
+A001,Amara Okafor,Application Support,Senior,18,12.3,68.5,83.8,8
+A003,Chloe Lindholm,Application Support,Senior,18,12.0,66.7,97.2,9
+A020,Tara Holt,Cloud & Infrastructure,Associate,13,8.7,66.7,80.8,4
+A029,Caleb Mensah,Security & Compliance,Associate,11,7.3,66.7,72.7,2
+A024,Xenia Ortiz,Training & LMS,Associate,16,10.3,64.6,90.3,4
+A030,Dana Teo,Security & Compliance,Associate,11,6.7,60.6,85.0,3
+A017,Quinn Marsh,Cloud & Infrastructure,Senior,16,9.7,60.4,82.8,5
+A028,Bianca Farrow,Security & Compliance,Associate,11,6.3,57.6,73.7,4
+A018,Rosa Vidal,Cloud & Infrastructure,Associate,13,7.0,53.8,90.5,6
+A022,Vera Petrov,Training & LMS,Senior,19,9.7,50.9,89.7,5
