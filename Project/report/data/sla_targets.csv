@@ -1,0 +1,5 @@
+priority,priority_rank,target_resolution_hours,compliance_goal
+Critical,1,4,0.95
+High,2,8,0.9
+Medium,3,24,0.9
+Low,4,72,0.85

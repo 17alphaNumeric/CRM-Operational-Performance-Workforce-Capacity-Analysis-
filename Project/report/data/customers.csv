@@ -1,0 +1,241 @@
+customer_id,industry,customer_tier,region,registration_date
+C0001,Insurance,Mid-Market,West,2022-01-02
+C0002,Education,Small Business,Northeast,2022-01-09
+C0003,Public Sector,Small Business,South,2022-01-10
+C0004,Legal,Small Business,Northeast,2022-02-02
+C0005,Legal,Mid-Market,Northeast,2022-02-03
+C0006,Public Sector,Small Business,Northeast,2022-02-06
+C0007,Healthcare,Small Business,Northeast,2022-03-02
+C0008,Healthcare,Small Business,Northeast,2022-03-12
+C0009,Education,Mid-Market,West,2022-03-12
+C0010,Education,Enterprise,South,2022-03-12
+C0011,Education,Small Business,Northeast,2022-03-17
+C0012,Financial Services,Small Business,South,2022-03-30
+C0013,Insurance,Mid-Market,Midwest,2022-04-07
+C0014,Education,Small Business,Northeast,2022-04-13
+C0015,Agriculture,Small Business,West,2022-04-23
+C0016,Education,Mid-Market,Northeast,2022-04-23
+C0017,Financial Services,Mid-Market,South,2022-05-23
+C0018,Healthcare,Mid-Market,Midwest,2022-06-03
+C0019,Education,Enterprise,West,2022-06-04
+C0020,Public Sector,Small Business,Midwest,2022-06-08
+C0021,Education,Mid-Market,West,2022-06-17
+C0022,Education,Small Business,Midwest,2022-06-22
+C0023,Insurance,Small Business,South,2022-06-22
+C0024,Insurance,Mid-Market,Northeast,2022-06-25
+C0025,Real Estate,Mid-Market,Northeast,2022-07-08
+C0026,Insurance,Small Business,West,2022-07-29
+C0027,Financial Services,Small Business,Northeast,2022-08-04
+C0028,Education,Small Business,South,2022-08-05
+C0029,Healthcare,Small Business,West,2022-08-06
+C0030,Financial Services,Mid-Market,Midwest,2022-09-03
+C0031,Financial Services,Mid-Market,Northeast,2022-09-06
+C0032,Real Estate,Mid-Market,Midwest,2022-10-05
+C0033,Agriculture,Enterprise,Midwest,2022-10-14
+C0034,Agriculture,Small Business,South,2022-10-19
+C0035,Financial Services,Small Business,Northeast,2022-10-21
+C0036,Insurance,Mid-Market,Midwest,2022-10-23
+C0037,Insurance,Small Business,Northeast,2022-11-08
+C0038,Healthcare,Small Business,South,2022-11-09
+C0039,Legal,Small Business,Northeast,2022-11-09
+C0040,Healthcare,Small Business,South,2022-11-12
+C0041,Healthcare,Small Business,West,2022-11-13
+C0042,Insurance,Mid-Market,Northeast,2022-11-18
+C0043,Financial Services,Mid-Market,South,2022-11-18
+C0044,Legal,Enterprise,Midwest,2022-11-19
+C0045,Financial Services,Small Business,South,2022-11-25
+C0046,Healthcare,Small Business,West,2022-12-08
+C0047,Healthcare,Small Business,Northeast,2022-12-16
+C0048,Insurance,Mid-Market,Northeast,2022-12-16
+C0049,Insurance,Mid-Market,South,2023-01-11
+C0050,Real Estate,Mid-Market,Northeast,2023-01-13
+C0051,Healthcare,Small Business,South,2023-01-19
+C0052,Legal,Small Business,Northeast,2023-01-22
+C0053,Legal,Enterprise,Midwest,2023-02-06
+C0054,Financial Services,Small Business,Northeast,2023-02-07
+C0055,Real Estate,Small Business,South,2023-02-16
+C0056,Education,Small Business,Northeast,2023-02-18
+C0057,Financial Services,Small Business,Northeast,2023-02-25
+C0058,Education,Small Business,West,2023-03-11
+C0059,Healthcare,Small Business,Northeast,2023-03-14
+C0060,Real Estate,Mid-Market,Northeast,2023-04-05
+C0061,Agriculture,Small Business,South,2023-04-05
+C0062,Insurance,Small Business,West,2023-04-12
+C0063,Insurance,Mid-Market,West,2023-04-20
+C0064,Financial Services,Small Business,West,2023-05-02
+C0065,Education,Enterprise,Midwest,2023-05-13
+C0066,Legal,Small Business,Midwest,2023-05-24
+C0067,Insurance,Enterprise,South,2023-05-24
+C0068,Financial Services,Small Business,South,2023-06-10
+C0069,Healthcare,Small Business,South,2023-06-11
+C0070,Public Sector,Mid-Market,West,2023-06-22
+C0071,Education,Mid-Market,West,2023-07-03
+C0072,Legal,Enterprise,South,2023-07-10
+C0073,Insurance,Small Business,South,2023-07-13
+C0074,Financial Services,Small Business,South,2023-07-21
+C0075,Financial Services,Mid-Market,Northeast,2023-08-03
+C0076,Education,Small Business,Northeast,2023-08-09
+C0077,Healthcare,Mid-Market,Northeast,2023-08-14
+C0078,Healthcare,Enterprise,Northeast,2023-08-18
+C0079,Insurance,Small Business,Midwest,2023-08-28
+C0080,Real Estate,Mid-Market,Midwest,2023-08-31
+C0081,Healthcare,Mid-Market,South,2023-09-03
+C0082,Insurance,Mid-Market,Northeast,2023-09-05
+C0083,Education,Mid-Market,South,2023-09-12
+C0084,Public Sector,Enterprise,South,2023-09-12
+C0085,Real Estate,Enterprise,Northeast,2023-09-16
+C0086,Financial Services,Mid-Market,Midwest,2023-09-28
+C0087,Public Sector,Small Business,South,2023-10-04
+C0088,Financial Services,Small Business,Northeast,2023-10-05
+C0089,Financial Services,Mid-Market,South,2023-10-06
+C0090,Education,Small Business,Northeast,2023-10-12
+C0091,Real Estate,Enterprise,Northeast,2023-10-18
+C0092,Healthcare,Mid-Market,South,2023-10-24
+C0093,Real Estate,Mid-Market,Midwest,2023-10-27
+C0094,Healthcare,Small Business,West,2023-11-02
+C0095,Education,Small Business,South,2023-11-04
+C0096,Real Estate,Small Business,West,2023-11-21
+C0097,Real Estate,Enterprise,West,2023-11-22
+C0098,Healthcare,Enterprise,Northeast,2023-12-03
+C0099,Healthcare,Small Business,Northeast,2023-12-08
+C0100,Insurance,Mid-Market,Midwest,2023-12-08
+C0101,Legal,Enterprise,Northeast,2023-12-20
+C0102,Education,Small Business,South,2024-01-12
+C0103,Financial Services,Small Business,Northeast,2024-01-17
+C0104,Financial Services,Enterprise,South,2024-02-24
+C0105,Insurance,Mid-Market,Northeast,2024-02-25
+C0106,Financial Services,Enterprise,South,2024-03-08
+C0107,Education,Small Business,Northeast,2024-03-12
+C0108,Education,Mid-Market,West,2024-03-22
+C0109,Healthcare,Small Business,South,2024-03-23
+C0110,Healthcare,Mid-Market,Midwest,2024-03-29
+C0111,Insurance,Small Business,Northeast,2024-04-07
+C0112,Insurance,Small Business,South,2024-04-08
+C0113,Education,Enterprise,West,2024-04-16
+C0114,Legal,Small Business,West,2024-04-19
+C0115,Financial Services,Small Business,Northeast,2024-04-30
+C0116,Healthcare,Enterprise,South,2024-05-05
+C0117,Healthcare,Mid-Market,South,2024-05-06
+C0118,Healthcare,Mid-Market,West,2024-05-11
+C0119,Legal,Small Business,West,2024-05-12
+C0120,Healthcare,Mid-Market,Midwest,2024-05-19
+C0121,Legal,Mid-Market,Northeast,2024-06-13
+C0122,Financial Services,Enterprise,Northeast,2024-06-23
+C0123,Healthcare,Small Business,West,2024-06-26
+C0124,Education,Mid-Market,South,2024-06-30
+C0125,Legal,Mid-Market,Midwest,2024-07-01
+C0126,Legal,Mid-Market,Midwest,2024-07-02
+C0127,Education,Small Business,Midwest,2024-07-13
+C0128,Healthcare,Small Business,Northeast,2024-07-21
+C0129,Legal,Mid-Market,Midwest,2024-07-22
+C0130,Education,Small Business,South,2024-07-26
+C0131,Agriculture,Small Business,Northeast,2024-07-29
+C0132,Real Estate,Enterprise,South,2024-08-15
+C0133,Healthcare,Small Business,South,2024-08-15
+C0134,Insurance,Small Business,West,2024-08-26
+C0135,Financial Services,Enterprise,Northeast,2024-08-28
+C0136,Education,Small Business,Northeast,2024-09-02
+C0137,Public Sector,Small Business,Northeast,2024-09-13
+C0138,Insurance,Small Business,Northeast,2024-09-18
+C0139,Legal,Mid-Market,Northeast,2024-09-25
+C0140,Financial Services,Enterprise,West,2024-10-01
+C0141,Education,Small Business,Northeast,2024-10-03
+C0142,Financial Services,Small Business,Northeast,2024-10-09
+C0143,Legal,Small Business,Northeast,2024-10-11
+C0144,Insurance,Small Business,Northeast,2024-10-16
+C0145,Healthcare,Mid-Market,South,2024-10-24
+C0146,Healthcare,Small Business,Northeast,2024-10-31
+C0147,Education,Small Business,Northeast,2024-11-13
+C0148,Agriculture,Small Business,South,2024-12-01
+C0149,Healthcare,Small Business,Northeast,2024-12-05
+C0150,Legal,Small Business,Midwest,2024-12-18
+C0151,Education,Small Business,South,2024-12-20
+C0152,Healthcare,Small Business,Northeast,2025-01-01
+C0153,Financial Services,Mid-Market,South,2025-01-05
+C0154,Real Estate,Small Business,West,2025-01-09
+C0155,Education,Small Business,South,2025-01-10
+C0156,Healthcare,Enterprise,Northeast,2025-01-15
+C0157,Insurance,Mid-Market,Northeast,2025-01-18
+C0158,Education,Mid-Market,Northeast,2025-01-18
+C0159,Healthcare,Small Business,South,2025-01-21
+C0160,Public Sector,Enterprise,Northeast,2025-01-26
+C0161,Education,Mid-Market,Northeast,2025-01-28
+C0162,Real Estate,Enterprise,Northeast,2025-02-04
+C0163,Healthcare,Small Business,Northeast,2025-02-22
+C0164,Real Estate,Mid-Market,West,2025-02-22
+C0165,Insurance,Small Business,Northeast,2025-03-01
+C0166,Real Estate,Small Business,West,2025-03-04
+C0167,Education,Enterprise,Midwest,2025-03-07
+C0168,Legal,Small Business,Midwest,2025-03-10
+C0169,Legal,Small Business,Northeast,2025-04-11
+C0170,Legal,Small Business,Northeast,2025-04-16
+C0171,Real Estate,Small Business,West,2025-04-20
+C0172,Healthcare,Enterprise,Midwest,2025-04-28
+C0173,Legal,Mid-Market,West,2025-05-03
+C0174,Real Estate,Mid-Market,Northeast,2025-05-08
+C0175,Real Estate,Small Business,South,2025-05-21
+C0176,Financial Services,Small Business,West,2025-05-22
+C0177,Agriculture,Mid-Market,South,2025-05-22
+C0178,Healthcare,Enterprise,Midwest,2025-05-30
+C0179,Financial Services,Small Business,Northeast,2025-06-09
+C0180,Insurance,Mid-Market,Northeast,2025-06-13
+C0181,Agriculture,Mid-Market,South,2025-06-21
+C0182,Legal,Small Business,South,2025-06-28
+C0183,Agriculture,Mid-Market,Midwest,2025-07-08
+C0184,Education,Enterprise,West,2025-08-15
+C0185,Public Sector,Small Business,South,2025-08-20
+C0186,Legal,Mid-Market,Midwest,2025-08-30
+C0187,Insurance,Mid-Market,South,2025-09-06
+C0188,Public Sector,Small Business,West,2025-09-25
+C0189,Financial Services,Small Business,South,2025-09-28
+C0190,Agriculture,Small Business,Midwest,2025-09-29
+C0191,Education,Enterprise,Northeast,2025-10-04
+C0192,Education,Enterprise,Northeast,2025-10-24
+C0193,Legal,Small Business,West,2025-11-16
+C0194,Real Estate,Mid-Market,Midwest,2025-11-20
+C0195,Financial Services,Enterprise,Northeast,2025-11-21
+C0196,Financial Services,Mid-Market,Northeast,2025-11-21
+C0197,Healthcare,Enterprise,Northeast,2025-11-30
+C0198,Healthcare,Mid-Market,South,2025-12-01
+C0199,Financial Services,Small Business,South,2025-12-04
+C0200,Education,Mid-Market,Midwest,2025-12-15
+C0201,Public Sector,Mid-Market,West,2025-12-18
+C0202,Financial Services,Small Business,Northeast,2025-12-23
+C0203,Financial Services,Enterprise,Northeast,2026-01-06
+C0204,Financial Services,Small Business,Northeast,2026-01-06
+C0205,Healthcare,Mid-Market,South,2026-01-18
+C0206,Education,Mid-Market,Midwest,2026-01-21
+C0207,Financial Services,Mid-Market,Northeast,2026-02-10
+C0208,Financial Services,Small Business,West,2026-02-17
+C0209,Financial Services,Mid-Market,Midwest,2026-02-23
+C0210,Real Estate,Small Business,West,2026-03-02
+C0211,Healthcare,Enterprise,South,2026-03-09
+C0212,Healthcare,Mid-Market,West,2026-03-10
+C0213,Agriculture,Mid-Market,Northeast,2026-03-12
+C0214,Financial Services,Small Business,South,2026-03-13
+C0215,Agriculture,Enterprise,Midwest,2026-03-21
+C0216,Healthcare,Small Business,Midwest,2026-03-31
+C0217,Legal,Mid-Market,Midwest,2026-04-01
+C0218,Education,Mid-Market,Midwest,2026-04-01
+C0219,Financial Services,Small Business,Midwest,2026-04-02
+C0220,Real Estate,Small Business,South,2026-04-14
+C0221,Legal,Small Business,South,2026-04-17
+C0222,Public Sector,Mid-Market,Northeast,2026-04-17
+C0223,Legal,Small Business,South,2026-04-23
+C0224,Education,Mid-Market,West,2026-05-03
+C0225,Legal,Enterprise,West,2026-05-07
+C0226,Financial Services,Enterprise,South,2026-05-20
+C0227,Financial Services,Mid-Market,Northeast,2026-05-29
+C0228,Legal,Small Business,Northeast,2026-05-29
+C0229,Healthcare,Enterprise,Northeast,2026-06-04
+C0230,Financial Services,Enterprise,Northeast,2026-06-11
+C0231,Agriculture,Enterprise,South,2026-06-14
+C0232,Financial Services,Enterprise,Northeast,2026-06-25
+C0233,Agriculture,Small Business,South,2026-06-26
+C0234,Agriculture,Mid-Market,South,2026-07-21
+C0235,Insurance,Mid-Market,South,2026-07-23
+C0236,Agriculture,Mid-Market,Midwest,2026-07-30
+C0237,Legal,Small Business,Northeast,2026-08-05
+C0238,Education,Enterprise,South,2026-08-10
+C0239,Public Sector,Small Business,Midwest,2026-08-17
+C0240,Education,Small Business,South,2026-08-24

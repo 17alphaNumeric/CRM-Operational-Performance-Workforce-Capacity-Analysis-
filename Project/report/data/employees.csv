@@ -1,0 +1,31 @@
+agent_id,agent_name,department,seniority,hire_date,assigned_workload
+A001,Amara Okafor,Application Support,Senior,2021-05-16,18
+A002,Ben Reyes,Application Support,Senior,2023-07-22,18
+A003,Chloe Lindholm,Application Support,Senior,2022-05-05,18
+A004,Diego Patel,Application Support,Associate,2019-03-11,15
+A005,Elena Moreau,Application Support,Associate,2022-01-16,15
+A006,Farid Haddad,Application Support,Associate,2021-12-04,15
+A007,Grace Novak,Application Support,Associate,2019-10-01,15
+A008,Hugo Kim,Application Support,Associate,2024-05-21,15
+A009,Imani Santos,Application Support,Associate,2021-08-04,15
+A010,Jonas Weber,CRM & Integrations,Senior,2021-11-29,18
+A011,Keiko Ito,CRM & Integrations,Senior,2020-08-04,18
+A012,Liam Doyle,CRM & Integrations,Associate,2021-02-10,15
+A013,Maya Rahman,CRM & Integrations,Associate,2024-01-06,15
+A014,Nadia Costa,CRM & Integrations,Associate,2021-07-22,15
+A015,Omar Bauer,CRM & Integrations,Associate,2023-08-18,15
+A016,Priya Singh,Cloud & Infrastructure,Senior,2020-01-05,16
+A017,Quinn Marsh,Cloud & Infrastructure,Senior,2023-12-23,16
+A018,Rosa Vidal,Cloud & Infrastructure,Associate,2020-03-18,13
+A019,Sami Nasser,Cloud & Infrastructure,Associate,2023-01-07,13
+A020,Tara Holt,Cloud & Infrastructure,Associate,2019-07-25,13
+A021,Umar Aziz,Cloud & Infrastructure,Associate,2019-11-16,13
+A022,Vera Petrov,Training & LMS,Senior,2022-09-18,19
+A023,Will Lane,Training & LMS,Senior,2021-12-19,19
+A024,Xenia Ortiz,Training & LMS,Associate,2024-09-02,16
+A025,Yusuf Demir,Training & LMS,Associate,2021-08-28,16
+A026,Zoe Quist,Training & LMS,Associate,2023-12-02,16
+A027,Aiden Boyd,Security & Compliance,Senior,2024-09-29,14
+A028,Bianca Farrow,Security & Compliance,Associate,2022-02-05,11
+A029,Caleb Mensah,Security & Compliance,Associate,2024-07-25,11
+A030,Dana Teo,Security & Compliance,Associate,2022-05-29,11
